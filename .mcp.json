@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "kie": {
+      "command": "npx",
+      "args": ["-y", "dainami-kie-mcp"],
+      "env": {
+        "KIE_API_KEY": "${KIE_API_KEY}",
+        "KIE_WORKSPACE_DIR": "/home/user/Mascot-Sublime"
+      }
+    }
+  }
+}
